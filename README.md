@@ -20,10 +20,10 @@ replace its project or claim features that are not implemented here.
 
 ## Project layout
 
-- src/ â€” application or library source.
-- public/ â€” static assets, when used by this project.
-- .github/workflows/ â€” repository automation and CI.
-- $LicenseFile â€” the license terms applying to this repository.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE.md - the license terms applying to this repository.
 
 ## Development
 
@@ -47,7 +47,7 @@ never commit the key itself.
 
 ## License
 
-This repository's license is documented in [$LicenseFile](./LICENSE.md).
+This repository's license is documented in [MIT License](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md).
 See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
 for related projects and shared tooling.
 
@@ -55,6 +55,6 @@ for related projects and shared tooling.
 
 <div align="center">
 
-[Repository](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin) Â· [README](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin#readme) Â· [License](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md)
+[Repository](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin) | [README](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md)
 
 </div>
