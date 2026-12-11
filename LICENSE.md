@@ -1,3 +1,13 @@
+<!-- ECO-SYS PROJECT LICENSE HEADER START -->
+<div align="center">
+
+**eco-defense-digital-twin Â· ECO-SYS**
+
+[Repository](<https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin>) Â· [README](<https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin#readme>) Â· [License](<https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md>)
+
+</div>
+<!-- ECO-SYS PROJECT LICENSE HEADER END -->
+
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                    ECO-SYS LICENSE HEADER                     -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
