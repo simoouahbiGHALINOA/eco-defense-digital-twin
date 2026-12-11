@@ -1,9 +1,9 @@
 <!-- ECO-SYS PROJECT LICENSE HEADER START -->
 <div align="center">
 
-**eco-defense-digital-twin Â· ECO-SYS**
+**eco-defense-digital-twin | ECO-SYS | MIT**
 
-[Repository](<https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin>) Â· [README](<https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin#readme>) Â· [License](<https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md>)
+[Repository](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin) | [README](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md)
 
 </div>
 <!-- ECO-SYS PROJECT LICENSE HEADER END -->
@@ -98,7 +98,7 @@ The GitHub owner of this repository is **simoouahbiGHALINOA**. ECO was initiated
 
 - **Repository owner profile:** [simoouahbiGHALINOA](https://github.com/simoouahbiGHALINOA)
 - **ECO creator profile:** [simoouahbiGHALINOA](https://github.com/simoouahbiGHALINOA)
-- **This repository:** [simoouahbiGHALINOA.github.io](https://github.com/simoouahbiGHALINOA/simoouahbiGHALINOA.github.io)
+- **This repository:** [eco-defense-digital-twin](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin)
 - **ECO website:** [www.0661619230.com](https://www.0661619230.com)
 
 These details identify the repository and ECO's origin. They do not claim ownership of GitHub, third-party services, or work independently created by other people.
