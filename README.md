@@ -47,7 +47,7 @@ never commit the key itself.
 
 ## License
 
-This repository's license is documented in [MIT License](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md).
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-defense-digital-twin/blob/main/LICENSE.md).
 See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
 for related projects and shared tooling.
 
